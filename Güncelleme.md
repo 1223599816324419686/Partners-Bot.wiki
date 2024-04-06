@@ -42,3 +42,5 @@ prefixli yardım menüsü için: `p!yardım`
 - [ ] Yüksek trafikte performans testleri planlanıyor.
 - [ ] Yeni özellikler üzerinde çalışmalar devam etmektedir.
 - [ ] Partner-bul Komutu Çalışması Düzeltilicek.
+
+Ek Bilgi: Çoğu Prefix Komutlarıda Buglar Tespit Edilmiştir. Lütfen Bug Bulursanız https://discord.gg/zEjQDkF62w Ticket Açarak Bize Derhal Bildirin.
