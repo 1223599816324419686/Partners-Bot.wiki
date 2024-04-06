@@ -5,4 +5,10 @@ Bu Sürümde Partners Botu Halka Açılmıştır. Gerekli Düzenlemeler Yapıld�
 * Bug İyileştirmeleri Devam Ediyor.
 
 ### BETA v0.0.2 Update
-BETA v0.0.2 Update Yakında! Tahmini Tarih: 04/06/2024
+Bu Sürümde Büyük Sunucularda / Çıkmadığı İçin `p!` ve `/` Komutlarıyla Daha Rahat Yapabilirler.
+prefixli yardım menüsü için: `p!yardım`
+
+* Güncelleme Devam Ediyor..
+* Prefixli Komutların Bug'ları Tespit Edilicek.
+* Prefixli Komutların Çalışabilinirliği Test Edilicek.
+* Doğru ve Hatasız Sonuçlanırsa Orjinal Botumuza Yükleyeceğiz.
