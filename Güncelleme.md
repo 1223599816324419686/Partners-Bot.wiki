@@ -4,7 +4,7 @@ Bu Sürümde Partners Botu Halka Açılmıştır. Gerekli Düzenlemeler Yapıld�
 * Komutlar Senkronize Edildi.
 * Bug İyileştirmeleri Devam Ediyor.
 
-### BETA v0.0.2 Update
+### BETA v0.1.2 Update
 Bu Sürümde Büyük Sunucularda `/` Çıkmadığı İçin `p!` ve `/` Komutlarıyla Daha Rahat Yapabilirler.
 prefixli yardım menüsü için: `p!yardım`
 
