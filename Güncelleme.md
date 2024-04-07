@@ -44,3 +44,23 @@ prefixli yardım menüsü için: `p!yardım`
 - [ ] Partner-bul Komutu Çalışması Düzeltilicek.
 
 Ek Bilgi: Çoğu Prefix Komutlarıda Buglar Tespit Edilmiştir. Lütfen Bug Bulursanız https://discord.gg/zEjQDkF62w Ticket Açarak Bize Derhal Bildirin.
+
+## Beta v.0.3.2 Update
+
+### Yapılan Değişiklikler:
+
+- `/partner-durum toggle` olarak değiştirildi `/partner-durum aç`
+- Kod temizliği ve optimizasyon yapıldı, gereksiz kod blokları kaldırıldı.
+- Embed mesajlar güncellendi, kullanıcı deneyimi iyileştirmeleri yapıldı.
+
+### Eklentiler:
+
+- Dinamik sayfalama için yeni sistem eklendi, kullanıcı arayüzü deneyimi geliştirildi.
+
+### Bilinen Hatalar ve Gelecek Planlar:
+
+- [ ] Çok dilli destek eksik, yakında eklenecek.
+- [ ] Yüksek trafikte performans testleri planlanıyor.
+- [ ] Yeni özellikler üzerinde çalışmalar devam etmektedir.
+- [ ] Partner-bul Komutu Çalışması Düzeltilicek.
+- [ ] Partner-ol Komutu Çalışması Düzeltilicek.
