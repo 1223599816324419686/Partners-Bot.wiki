@@ -101,7 +101,7 @@ Ek Bilgi: Çoğu Prefix Komutlarıda Buglar Tespit Edilmiştir. Lütfen Bug Bulu
 
 ### Düzeltilemeyen Hatalar:
 
-- **Partner-ol.js**'deki yani `/partner-ol`Komutu Şuanlık Dil Desteği Gelememektedir. Geliştirici Ekiplerimiz Araştılıyor.
+- **Partner-ol.js**'deki yani `/partner-ol` Komutu Şuanlık Dil Desteği Gelememektedir. Geliştirici Ekiplerimiz Araştılıyor.
 
 ### Eklentiler:
 
