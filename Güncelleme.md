@@ -84,3 +84,32 @@ Ek Bilgi: Çoğu Prefix Komutlarıda Buglar Tespit Edilmiştir. Lütfen Bug Bulu
 - Buga Girmiş veya Botu Ciddi Derecede Buga Sokacak Komutlar Tester(Test) Ekipleri Tarafından İnceliyor.
 - Botlist Sistemi Gecikicek.
 
+## Beta v.0.2.3 Update
+
+### Yapılan Değişiklikler:
+
+- **Çok Dilli Destek Eklendi:** Bot şimdi İngilizce ve Türkçe dillerini destekliyor, diğer dillerin eklenmesi planlanıyor.
+- **Komutlar Güncellendi:** Tüm komutlar çok dilli desteği kapsayacak şekilde güncellendi. Kullanıcılar artık kendi dil tercihlerine göre bot ile etkileşimde bulunabilir.
+- **Dinamik Yardım Komutu:** Yardım komutu, kullanıcının izinlerine ve dil ayarlarına bağlı olarak dinamik olarak güncelleniyor.
+- **Komut İşleme Optimizasyonu:** Komut işleme mekanizması optimize edildi, performans ve ölçeklenebilirlik artırıldı.
+- **Hata Ayıklama ve Optimizasyon:** Genel kod temizliği yapıldı, gereksiz kod parçaları kaldırıldı.
+
+### Düzeltilen Hatalar:
+
+- **Etkileşim Hataları Giderildi:** Kullanıcıların dil tercihlerinin yanlış işlenmesi sorunu çözüldü.
+- **Metin Girişi Doğrulaması:** Modal gönderimlerinde metin girişi doğrulaması geliştirildi, hatalar minimize edildi.
+
+### Düzeltilemeyen Hatalar:
+
+- **Partner-ol.js**'deki yani `/partner-ol`Komutu Şuanlık Dil Desteği Gelememektedir. Geliştirici Ekiplerimiz Araştılıyor.
+
+### Eklentiler:
+
+- **Yeni Komutlar Eklendi:** Kullanıcıların bot metinlerini güncellemesine olanak tanıyan yeni komutlar eklendi.
+- **Kullanıcı Arayüzü Geliştirildi:** Kullanıcı deneyimini artırmak için arayüz iyileştirmeleri yapıldı.
+
+### Bilinen Hatalar ve Gelecek Planlar:
+
+- **Çok Dilli Destek Genişletilecek:** Şu an için sınırlı diller desteklenmekte, gelecek güncellemelerde daha fazla dil desteği sağlanacak.(İsteğe Bağlı)
+- **Performans İyileştirmeleri:** Yüksek trafikte performans testleri yapılacak ve gerekli optimizasyonlar uygulanacak.
+- **Yeni Özellikler Eklenecek:** Botun işlevselliğini artıracak yeni özellikler üzerinde çalışmalar devam etmektedir.
