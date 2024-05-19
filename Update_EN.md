@@ -113,3 +113,35 @@ Additional Information: Bugs have been detected in most prefix commands. Please 
 - **Multilingual Support to be Expanded:** Limited languages are currently supported, more languages will be supported in future updates.(Optional)
 - **Performance Improvements:** Performance tests will be performed in high traffic and necessary optimizations will be applied.
 - **New Features to be Added:** Work continues on new features that will increase the functionality of the bot.
+
+## Beta v.0.2.5 Update
+
+### The changes that have been made:
+
+- **Partner-Status Command Updated:** The `partner-status` command has been rearranged so that users can check and change their partnership status.
+- **Interaction Management Improved:** Improved event handlers for button interactions have been added, "Unknown interaction" error has been reduced.
+- **Multilingual Support Added:** The bot now supports English and Turkish languages, other languages ​​are planned to be added.
+- **Commands Updated:** All commands have been updated to include multilingual support. Users can now interact with the bot according to their language preferences.
+- **Dynamic Help Command:** The help command is updated dynamically depending on the user's permissions and language settings.
+- **Command Processing Optimization:** The command processing mechanism has been optimized, performance and scalability have been increased.
+- **Debugging and Optimization:** General code cleaning was done, unnecessary code parts were removed.
+
+### Bugs Fixed:
+
+- **Interaction Errors Fixed:** The problem of incorrect processing of users' language preferences has been resolved.
+- **Text Input Validation:** Text input validation in modal submissions has been improved and errors have been minimized.
+
+### Uncorrectable Errors:
+
+- The `/partner-ol` command in **partner-ol.js** is not currently supported. Our Developer Teams Are Being Investigated.
+
+### Additions:
+
+- **New Commands Added:** New commands have been added that allow users to update bot texts.
+- **User Interface Improved:** Interface improvements have been made to increase user experience.
+
+### Known Bugs and Future Plans:
+
+- **Multilingual Support Will Be Expanded:** Limited languages ​​are currently supported, more language support will be provided in future updates.
+- **Performance Improvements:** Performance tests will be carried out in high traffic and necessary optimizations will be applied.
+- **New Features Will Be Added:** Work continues on new features that will increase the functionality of the bot.
