@@ -145,3 +145,24 @@ Ek Bilgi: Çoğu Prefix Komutlarıda Buglar Tespit Edilmiştir. Lütfen Bug Bulu
 - **Çok Dilli Destek Genişletilecek:** Şu an için sınırlı diller desteklenmekte, gelecek güncellemelerde daha fazla dil desteği sağlanacak.
 - **Performans İyileştirmeleri:** Yüksek trafikte performans testleri yapılacak ve gerekli optimizasyonlar uygulanacak.
 - **Yeni Özellikler Eklenecek:** Botun işlevselliğini artıracak yeni özellikler üzerinde çalışmalar devam etmektedir.
+
+## Beta v.0.2.5.1 Update
+
+### Yapılan Değişiklikler:
+
+- **Komut Sıralaması Değiştirildi:** Komutların sıralaması yeniden düzenlendi ve optimize edildi. Bu değişiklik ile kullanıcıların komutları daha kolay ve hızlı bulmaları amaçlandı.
+
+### Başarısızlıklar ve Hatalar:
+
+- **Dil Desteği Entegrasyonu Başarısız Oldu:** Dil desteği eklenirken bazı hatalarla karşılaşıldı. `partner-ol.js` ve `istatistik.js` komutlarında dil desteği uygulanamadı.
+- **Komut Kaydı Hatası:** Komut isimlerinin benzersiz olması gerekliliği nedeniyle `Invalid Form Body` hatası alındı. Bu hata çözülmeye çalışıldı ancak başarılı olunamadı.
+- **EmbedBuilder Hatası:** EmbedBuilder ile ilgili hatalar çözülemedi. `EmbedBuilder.addFields` fonksiyonunda bir alan adı veya değeri eksik olduğunda hata veriyor.
+- **MaxListenersExceededWarning Hatası:** Botun çalıştırılması sırasında EventEmitter memory leak uyarısı alındı. Bu hata giderilemedi.
+
+### Bilinen Hatalar ve Gelecek Planlar:
+
+- **Performans İyileştirmeleri:** Yüksek trafikte performans testleri yapılacak ve gerekli optimizasyonlar uygulanacak.
+- **Dil Desteği Genişletilecek:** Şu an için sınırlı diller desteklenmekte, gelecek güncellemelerde daha fazla dil desteği sağlanacak.
+- **Yeni Özellikler Eklenecek:** Botun işlevselliğini artıracak yeni özellikler üzerinde çalışmalar devam etmektedir.
+
+Bu sürümde karşılaşılan hatalar nedeniyle bazı özellikler devreye alınamadı ve hatalar giderilmeye çalışılıyor. Destek ve anlayışınız için teşekkür ederiz.
