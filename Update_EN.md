@@ -145,3 +145,24 @@ Additional Information: Bugs have been detected in most prefix commands. Please 
 - **Multilingual Support Will Be Expanded:** Limited languages ​​are currently supported, more language support will be provided in future updates.
 - **Performance Improvements:** Performance tests will be carried out in high traffic and necessary optimizations will be applied.
 - **New Features Will Be Added:** Work continues on new features that will increase the functionality of the bot.
+
+## Beta v.0.2.5.1 Update
+
+### The changes that have been made:
+
+- **Command Order Changed:** The order of commands has been rearranged and optimized. This change was intended to make users find commands easier and faster.
+
+### Failures and Errors:
+
+- **Language Support Integration Failed:** Some errors were encountered while adding language support. Language support could not be implemented in `partner-ol.js` and `statistik.js` commands.
+- **Command Registration Error:** 'Invalid Form Body' error was received due to the requirement that command names be unique. An attempt was made to resolve this error but was unsuccessful.
+- **EmbedBuilder Error:** EmbedBuilder related errors could not be resolved. It gives an error when a field name or value is missing in the `EmbedBuilder.addFields` function.
+- **MaxListenersExceededWarning Error:** EventEmitter memory leak warning was received while running the bot. This error could not be resolved.
+
+### Known Bugs and Future Plans:
+
+- **Performance Improvements:** Performance tests will be carried out in high traffic and necessary optimizations will be applied.
+- **Language Support Will Be Expanded:** Limited languages ​​are currently supported, more language support will be provided in future updates.
+- **New Features Will Be Added:** Work continues on new features that will increase the functionality of the bot.
+
+Due to errors encountered in this version, some features could not be activated and errors are being tried to be fixed. Thank you for your support and understanding.
