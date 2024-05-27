@@ -166,3 +166,31 @@ Additional Information: Bugs have been detected in most prefix commands. Please 
 - **New Features Will Be Added:** Work continues on new features that will increase the functionality of the bot.
 
 Due to errors encountered in this version, some features could not be activated and errors are being tried to be fixed. Thank you for your support and understanding.
+
+## Beta v.0.2.6 Update
+
+### Changes Made:
+
+- **Increased Maximum Listeners:** Increased the maximum number of listeners to 20 to prevent `MaxListenersExceededWarning`.
+- **Improved Error Handling:** Enhanced error handling for guild information fetching:
+  - Now logs errors only if the error code is not `10004` (Unknown Guild).
+  - Ensures the bot continues to function even if some guilds cannot be fetched.
+
+### Bugs Fixed:
+
+- **Selection Menu Updated:** Replaced deprecated `isSelectMenu()` with `isStringSelectMenu()`.
+- **Interaction Errors Resolved:** Fixed `InteractionAlreadyReplied` error:
+  - Added checks to ensure `interaction.reply` or `interaction.followUp` is called only once per interaction.
+  - Implemented proper error handling to ensure interactions are not acknowledged multiple times.
+
+### Additions:
+
+- **Error Logging Added:** Added comprehensive error logging to identify issues with guild fetching.
+- **Text Adjustments:** Minor text adjustments and translation improvements for better clarity.
+
+### Known Issues and Future Plans:
+
+- **Performance Improvements:** High traffic performance tests will be conducted and necessary optimizations applied.
+- **New Features:** New features to enhance bot functionality are in development.
+
+In this release, some features could not be activated due to encountered issues, and efforts are being made to resolve these bugs. Thank you for your support and understanding.
