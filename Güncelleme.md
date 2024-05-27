@@ -166,3 +166,30 @@ Ek Bilgi: Çoğu Prefix Komutlarıda Buglar Tespit Edilmiştir. Lütfen Bug Bulu
 - **Yeni Özellikler Eklenecek:** Botun işlevselliğini artıracak yeni özellikler üzerinde çalışmalar devam etmektedir.
 
 Bu sürümde karşılaşılan hatalar nedeniyle bazı özellikler devreye alınamadı ve hatalar giderilmeye çalışılıyor. Destek ve anlayışınız için teşekkür ederiz.
+
+## Beta v.0.2.6 Update
+
+### Yapılan Değişiklikler:
+
+- **Maksimum Dinleyici Sayısı Artırıldı:** `MaxListenersExceededWarning` uyarısını önlemek için maksimum dinleyici sayısı 20'ye çıkarıldı.
+- **Hata Yönetimi İyileştirildi:** Sunucu bilgisi alma işlemleri için gelişmiş hata yönetimi eklendi:
+  - Hata kodu `10004` (Bilinmeyen Sunucu) olmadıkça yalnızca hataları günlüğe kaydeder.
+  - Bazı sunucular alınamazsa bile botun çalışmaya devam etmesini sağlar.
+
+### Düzeltilen Hatalar:
+
+- **Seçim Menüsü Düzeltildi:** Kullanımdan kaldırılan `isSelectMenu()` fonksiyonu yerine `isStringSelectMenu()` fonksiyonu kullanıldı.
+- **Etkileşim Hataları Giderildi:** `InteractionAlreadyReplied` hatası çözüldü:
+  - Her etkileşim için yalnızca bir kez `interaction.reply` veya `interaction.followUp` çağrıldığından emin olmak için kontroller eklendi.
+  - Etkileşimlerin birden fazla kez onaylanmamasını sağlamak için doğru hata yönetimi uygulandı.
+
+### Eklentiler:
+
+- **Hata Günlüğü Eklendi:** Sunucu bilgisi alma işlemlerindeki sorunları belirlemek için kapsamlı hata günlüğü eklendi.
+- **Metin Ayarlamaları:** Daha iyi anlaşılırlık için küçük metin ayarlamaları ve çeviri iyileştirmeleri yapıldı.
+
+### Bilinen Hatalar ve Gelecek Planlar:
+
+- **Performans İyileştirmeleri:** Yüksek trafikte performans testleri yapılacak ve gerekli optimizasyonlar uygulanacak.
+- **Yeni Özellikler Eklenecek:** Botun işlevselliğini artıracak yeni özellikler üzerinde çalışmalar devam etmektedir.
+
