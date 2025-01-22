@@ -193,3 +193,51 @@ Bu sürümde karşılaşılan hatalar nedeniyle bazı özellikler devreye alına
 - **Performans İyileştirmeleri:** Yüksek trafikte performans testleri yapılacak ve gerekli optimizasyonlar uygulanacak.
 - **Yeni Özellikler Eklenecek:** Botun işlevselliğini artıracak yeni özellikler üzerinde çalışmalar devam etmektedir.
 
+# Beta v0.3.0 Update COMİNG SOON!
+
+## Yapılan Değişiklikler
+
+### Partner Sistemi Yeniden Tasarlandı
+
+- **Kurulum ve yönetim sistemi baştan sona yenilendi:**
+  - Adım adım kurulum süreci eklendi.
+  - Her adımda tekrar deneme seçeneği sunuldu.
+  - İptal butonu ile kurulumu durdurma özelliği eklendi.
+  - Kanal ve rol kontrolleri güçlendirildi.
+
+## Düzeltilen Hatalar
+
+- **Veri Kaydetme Sorunu Çözüldü:**
+  - Partner sistemi ayarlarının kaydedilmemesi sorunu giderildi.
+  - Dosya yönetim sistemi yeniden yazıldı.
+  - Veri kaydetme ve okuma işlemleri iyileştirildi.
+  - Hata yönetimi geliştirildi.
+  - Debug logları eklendi.
+
+## Eklentiler
+
+- **Karakter Sınırı:** Partner metni için 1000 karakter sınırı getirildi.
+- **Durum Göstergesi:** Ayarlar menüsüne partner sistemi durum göstergesi eklendi.
+- **Detaylı Hata Bildirimi:** Kurulum sırasında daha açıklayıcı hata mesajları eklendi.
+
+## Bilinen Hatalar ve Gelecek Planlar
+
+### Partner Sistemi Geliştirmeleri
+
+- Otomatik partner temizleme sistemi geliştirilecek.
+- Partner istatistikleri eklenecek.
+- Partner şablonları özelliği getirilecek.
+- Partner kategorileri eklenecek.
+- Otomatik partner bulma sistemi üzerinde çalışılacak.
+- Partner rozetleri sistemi planlanıyor.
+- Partner sıralaması özelliği eklenecek.
+- Partner doğrulama sistemi geliştirilecek.
+- Partner reklam sistemi üzerinde çalışılacak.
+
+## Notlar
+
+- Bu güncelleme ile partner sisteminin temelleri yeniden atıldı.
+- Gelecek güncellemelerde yeni özellikler eklenmeye devam edecek.
+- Kullanıcı geri bildirimleri doğrultusunda iyileştirmeler yapılacak.
+
+
